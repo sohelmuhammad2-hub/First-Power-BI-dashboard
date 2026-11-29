@@ -1,0 +1,16 @@
+Team_ID,Team_Name,Site,Country,Site_Type,Primary_Channel,Manager_ID
+T001,HYD_Alpha,Hyderabad,India,Offshore,Voice,M001
+T002,HYD_Bravo,Hyderabad,India,Offshore,Chat,M002
+T003,HYD_Charlie,Hyderabad,India,Offshore,Email,M003
+T004,HYD_Delta,Hyderabad,India,Offshore,Voice,M004
+T005,HYD_Echo,Hyderabad,India,Offshore,Chat,M005
+T006,BAN_Alpha,Bangalore,India,Offshore,Voice,M006
+T007,BAN_Bravo,Bangalore,India,Offshore,Chat,M007
+T008,BAN_Charlie,Bangalore,India,Offshore,Email,M008
+T009,BAN_Delta,Bangalore,India,Offshore,Voice,M009
+T010,BAN_Echo,Bangalore,India,Offshore,Chat,M010
+T011,MAN_Alpha,Manchester,United Kingdom,Onshore,Voice,M011
+T012,MAN_Bravo,Manchester,United Kingdom,Onshore,Chat,M012
+T013,MAN_Charlie,Manchester,United Kingdom,Onshore,Email,M013
+T014,MAN_Delta,Manchester,United Kingdom,Onshore,Voice,M014
+T015,MAN_Echo,Manchester,United Kingdom,Onshore,Chat,M015
