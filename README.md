@@ -1,26 +1,16 @@
-# Operations Performance & Customer Experience Dashboard
+# Power BI Portfolio
 
-## Project Overview
-An end-to-end Business Intelligence project developed to analyse contact centre operations, productivity, customer experience and quality performance.
+Welcome to my Power BI portfolio.
 
-The project uses a synthetic dataset containing 100,000 operational records and demonstrates data preparation, SQL-based analysis, data modelling and interactive dashboard development.
+I am an Analytics professional with experience
+in SQL, Amazon Redshift, QuickSight, Tableau
+and Power BI.
 
-## Technologies
-- PostgreSQL
-- Advanced SQL
-- Microsoft Power BI
-- DAX
-- Data Modelling
+This repository showcases my projects in
+business intelligence, data analytics and
+dashboard development.
 
-## Dashboard Pages
-1. Executive Overview
-2. Productivity Analysis
-3. Customer Experience & Quality
+## Projects
 
-## Dataset
-The project uses synthetic contact centre data covering January–December 2025.
-
-The dataset includes operational metrics, agent information, team details, dates and monthly performance targets.
-
-## Important Note
-This is an independent portfolio project developed using synthetic data. It does not contain confidential Amazon data or represent actual Amazon operational performance.
+### 1. Operations Performance Dashboard
+Technologies: PostgreSQL, SQL, Power BI, DAX
